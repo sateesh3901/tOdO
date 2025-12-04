@@ -1,0 +1,39 @@
+.container {
+  display: flex;
+  justify-content: center;   
+  align-items: center;      
+  height: 100vh;             
+  background: linear-gradient(135deg, skyblue, white);
+  color: white;
+
+}
+
+.card {
+background: linear-gradient(135deg, lightgreen, #ce93d8);
+color: white;
+
+  width: 400px;
+  padding: 25px;
+  border-radius: 10px;             
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+  text-align: center;          
+  border: 1px solid #ddd;
+}
+
+.card input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}
+
+.card button {
+  padding: 6px 12px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+h1,p,button{
+  color: black
+}
